@@ -1,0 +1,88 @@
+body{
+    margin: 1px;
+    border: 3px solid black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.hero{
+    background: url("./images/about2.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    min-height: 100vh;
+}
+.overlay{
+    background:rgba(0,70,50,.65);
+    height:100%;
+    display:flex;
+    align-items:center;
+}
+.about{
+    position: relative;
+    max-height: 300px;
+}
+.bi-airplane{
+    color:green;
+}
+.bi-facebook{
+    color: white;
+}
+.bi-instagram{
+    color: white;
+}
+.bi-linkedin{
+    color: white;
+}
+.bi-pinterest{
+    color: white;
+}
+.bi-check{
+    color: green;
+}
+.bi-chevron-right{
+    color: green;
+}
+.bi-cart-fill{
+    color: green;
+}
+.bi-airplane-engines-fill{
+    color: green;
+}
+.bi-globe-americas-fill{
+    color: green;
+}
+.Footer{
+    background-color: #068b067f;
+}
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 10px;
+}
+.gallery img{
+    width:100%;
+    border-radius:8px;
+}
+.services{
+    min-height: 70vh;
+}
+.food{
+    text-align: center;
+    background-color: white;
+    min-height: 30vh;
+    min-width: 20vh;
+    padding: 15px,15px,15px,15px;
+}
+.travel{
+    text-align: center;
+    background-color: white;
+    min-height: 30vh;
+    min-width: 20vh;
+    padding: 15px,15px,15px,15px;
+}
+.solo{
+    text-align: center;
+    background-color: white;
+    min-height: 30vh;
+    min-width: 20vh;
+    padding: 15px,15px,15px,15px;
+}
